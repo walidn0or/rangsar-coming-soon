@@ -13,7 +13,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Enable launch mode
 
-Set `COMING_SOON=true` in `.env.local` for development, then restart the dev server. For production, set it in the hosting environment before building or redeploying.
+Launch mode is enabled by default while the launch date is in the future. Set `COMING_SOON=false` in `.env.local` or in the hosting environment to disable it explicitly, then restart or redeploy.
 
 Set `NEXT_PUBLIC_SITE_URL` to the deployed site URL in production so Open Graph and Twitter previews use absolute logo URLs, for example `NEXT_PUBLIC_SITE_URL=https://your-domain.com`.
 

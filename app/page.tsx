@@ -81,7 +81,8 @@ async function LaunchGate() {
   await connection();
   // `connection()` opts this component into request-time rendering, so this
   // clock read is intentionally evaluated for each request.
-  const waiting = process.env.COMING_SOON === "true" && currentTime() < launchTime;
+  const launchMode = process.env.COMING_SOON !== "false";
+  const waiting = launchMode && currentTime() < launchTime;
   return waiting ? <ComingSoon /> : <RealHome />;
 }
 
