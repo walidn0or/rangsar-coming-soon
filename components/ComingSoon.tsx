@@ -293,13 +293,13 @@ export default function ComingSoon() {
             <span>RANGSAR</span>
           </div>
           <span className="header-note">
-            <span className="status-dot" /> A NEW CHAPTER IS NEAR
+            <span className="status-dot" aria-hidden="true" />
           </span>
         </header>
 
         <section className="hero" aria-labelledby="launch-title">
           <div className="hero-copy">
-            <p className="eyebrow"><span /> THE NEXT CHAPTER</p>
+            <p className="eyebrow"><span aria-hidden="true" /></p>
             <h1 id="launch-title">The <em>Awakening</em></h1>
             <p className="hero-description">A new light is finding its way into the world.</p>
           </div>
